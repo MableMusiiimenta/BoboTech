@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BoboTech — AI, Innovation, and Software Solutions</title>
+    <meta name="description" content="BoboTech builds AI-powered, innovative software solutions for companies and organizations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="icon" href="./assets/img/logo.svg">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#0ea5e9">
+</head>
+<body>
+    <header class="site-header">
+        <a href="/" class="brand" aria-label="BoboTech Home">
+            <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo">
+            <span class="brand-name">BoboTech</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+            <a href="/" class="nav-link active">Home</a>
+            <a href="./services.html" class="nav-link">Services</a>
+            <a href="./about.html" class="nav-link">About</a>
+            <a href="./contact.html" class="nav-link">Contact</a>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h1>AI that accelerates innovation</h1>
+                    <p>We design, build, and scale AI-powered software for ambitious companies and organizations. From strategy to production, we partner to deliver measurable outcomes.</p>
+                    <div class="hero-ctas">
+                        <a href="./services.html" class="btn btn-primary">Explore Services</a>
+                        <a href="./contact.html" class="btn btn-ghost">Talk to Us</a>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="glass-card">
+                        <h3>Real-time Insights</h3>
+                        <p>Streaming analytics pipeline delivering insights in milliseconds.</p>
+                        <div class="sparkline" aria-hidden="true"></div>
+                    </div>
+                    <div class="glass-card delay">
+                        <h3>Generative Apps</h3>
+                        <p>Safe, auditable, and aligned LLM workflows tailored to your domain.</p>
+                        <div class="chips">
+                            <span>RAG</span><span>Agents</span><span>Evaluation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="logos" aria-label="Trusted by">
+            <div class="container logos-row">
+                <span>Trusted by teams building the future</span>
+                <div class="logo-line">
+                    <div class="logo-pill">FinTech</div>
+                    <div class="logo-pill">Health</div>
+                    <div class="logo-pill">Energy</div>
+                    <div class="logo-pill">Public Sector</div>
+                    <div class="logo-pill">Research</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="features container">
+            <header class="section-header">
+                <h2>What we do</h2>
+                <p>End-to-end capabilities from discovery to delivery.</p>
+            </header>
+            <div class="grid features-grid">
+                <article class="card feature">
+                    <h3>AI Strategy & Readiness</h3>
+                    <p>Assess your data, workflows, and value chain to prioritize high-ROI AI opportunities.</p>
+                </article>
+                <article class="card feature">
+                    <h3>LLM Apps & Agents</h3>
+                    <p>Domain-grounded assistants, RAG systems, and evaluators that scale with your org.</p>
+                </article>
+                <article class="card feature">
+                    <h3>Custom Software Delivery</h3>
+                    <p>From prototypes to platforms: cloud-native services, APIs, and modern frontends.</p>
+                </article>
+                <article class="card feature">
+                    <h3>ML Systems & MLOps</h3>
+                    <p>Data pipelines, model training, deployment, and monitoring with best practices.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta container">
+            <div class="cta-card">
+                <h2>Ship your next breakthrough faster</h2>
+                <p>Book a free discovery session. We’ll align on goals, timeline, and feasibility.</p>
+                <a href="./contact.html" class="btn btn-primary">Get in touch</a>
+            </div>
+        </section>
+
+        <section class="testimonials container">
+            <header class="section-header">
+                <h2>Results that matter</h2>
+            </header>
+            <div class="grid testimonials-grid">
+                <blockquote class="card quote">
+                    <p>“BoboTech reduced our processing time by 82% with a robust AI pipeline.”</p>
+                    <footer>CTO, Energy Analytics</footer>
+                </blockquote>
+                <blockquote class="card quote">
+                    <p>“Their LLM agent became our team’s copilot—quality up, cost down.”</p>
+                    <footer>Head of Ops, HealthTech</footer>
+                </blockquote>
+                <blockquote class="card quote">
+                    <p>“From concept to production in 8 weeks. Outstanding execution.”</p>
+                    <footer>VP Engineering, FinTech</footer>
+                </blockquote>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="/" class="brand">
+                    <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo small">
+                    <span class="brand-name">BoboTech</span>
+                </a>
+                <p class="muted">AI and innovation partners for forward-thinking teams.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="./services.html">Services</a>
+                <a href="./about.html">About</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+            <form id="newsletterForm" class="newsletter" novalidate>
+                <label for="newsletterEmail" class="sr-only">Email</label>
+                <input id="newsletterEmail" type="email" placeholder="Your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+                <p class="form-help" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+        <div class="legal container">
+            <small>© <span id="year"></span> BoboTech. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+    
+</body>
+</html>
+
+

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About — BoboTech</title>
+    <meta name="description" content="Learn about BoboTech's mission, values, and team.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="icon" href="./assets/img/logo.svg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="brand" aria-label="BoboTech Home">
+                <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo">
+                <span class="brand-name">BoboTech</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <a href="/" class="nav-link">Home</a>
+                <a href="./services.html" class="nav-link">Services</a>
+                <a href="./about.html" class="nav-link active">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <header class="section-header" style="margin-top:2rem;">
+            <h1>About BoboTech</h1>
+            <p class="muted">Our mission is to turn cutting-edge AI into practical outcomes.</p>
+        </header>
+
+        <section class="grid" style="grid-template-columns: 1fr 1fr; gap: 1.25rem;">
+            <article class="card">
+                <h2>Mission</h2>
+                <p>Help organizations unlock new capabilities with responsible AI and resilient software.</p>
+            </article>
+            <article class="card">
+                <h2>Values</h2>
+                <ul>
+                    <li>Impact over hype</li>
+                    <li>Safety, ethics, and inclusivity</li>
+                    <li>Open collaboration</li>
+                    <li>Measurable outcomes</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="card" style="margin:1rem 0 2rem;">
+            <h2>How we work</h2>
+            <p>Small, senior teams focused on rapid learning cycles. We co-create with your domain experts and integrate with your systems to ensure adoption and scale.</p>
+        </section>
+
+        <section class="grid" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="card">
+                <h3>Discovery</h3>
+                <p>Workshops and rapid prototypes to derisk feasibility.</p>
+            </div>
+            <div class="card">
+                <h3>Build</h3>
+                <p>Ship in increments with continuous evaluation and feedback.</p>
+            </div>
+            <div class="card">
+                <h3>Scale</h3>
+                <p>Harden systems, automate, and enable teams to operate.</p>
+            </div>
+        </section>
+
+        <section class="cta" style="padding-top:0;">
+            <div class="cta-card">
+                <h2>We’d love to collaborate</h2>
+                <p>Tell us what you’re building and where you want to go.</p>
+                <a href="./contact.html" class="btn btn-primary">Contact us</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="/" class="brand">
+                    <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo small">
+                    <span class="brand-name">BoboTech</span>
+                </a>
+                <p class="muted">AI and innovation partners for forward-thinking teams.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="./services.html">Services</a>
+                <a href="./about.html">About</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+            <form id="newsletterForm" class="newsletter" novalidate>
+                <label for="newsletterEmail" class="sr-only">Email</label>
+                <input id="newsletterEmail" type="email" placeholder="Your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+                <p class="form-help" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+        <div class="legal container">
+            <small>© <span id="year"></span> BoboTech. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
+
+

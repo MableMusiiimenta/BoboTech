@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Services — BoboTech</title>
+    <meta name="description" content="Explore BoboTech's services: AI strategy, LLM apps, MLOps, and custom software.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="icon" href="./assets/img/logo.svg">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <a href="/" class="brand" aria-label="BoboTech Home">
+                <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo">
+                <span class="brand-name">BoboTech</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Primary">
+                <a href="/" class="nav-link">Home</a>
+                <a href="./services.html" class="nav-link active">Services</a>
+                <a href="./about.html" class="nav-link">About</a>
+                <a href="./contact.html" class="nav-link">Contact</a>
+                <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <header class="section-header" style="margin-top:2rem;">
+            <h1>Services</h1>
+            <p class="muted">From strategy to production. Flexible engagement models that fit your goals.</p>
+        </header>
+
+        <section class="grid" style="grid-template-columns: 1.3fr .7fr; gap: 1.5rem;">
+            <div class="card">
+                <h2>AI Strategy & Readiness</h2>
+                <p>We evaluate where AI can create durable value in your organization and design a roadmap to get there.</p>
+                <ul>
+                    <li>Opportunity discovery workshops</li>
+                    <li>Data landscape and governance assessment</li>
+                    <li>Risk, safety, and compliance planning</li>
+                    <li>ROI modeling and KPI definitions</li>
+                </ul>
+            </div>
+            <aside class="card">
+                <h3>Typical outcomes</h3>
+                <p class="muted">Prioritized initiative list, technical feasibility plan, cost and timeline.</p>
+            </aside>
+        </section>
+
+        <section class="grid" style="grid-template-columns: 1fr 1fr; margin-top:1rem;">
+            <article class="card">
+                <h2>LLM Apps & Agents</h2>
+                <p>Custom assistants tailored to your domain with human-in-the-loop and evaluation baked in.</p>
+                <ul>
+                    <li>RAG systems with vector search</li>
+                    <li>Workflow orchestration and tool-use</li>
+                    <li>Guardrails, safety, and audit trails</li>
+                    <li>Automated evaluation and continuous improvement</li>
+                </ul>
+            </article>
+            <article class="card">
+                <h2>Custom Software Delivery</h2>
+                <p>Cloud-native services, web apps, and integrations aligned to business outcomes.</p>
+                <ul>
+                    <li>APIs and microservices</li>
+                    <li>Modern frontends and design systems</li>
+                    <li>CI/CD and cloud infrastructure</li>
+                    <li>Observability and performance engineering</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="card" style="margin:1rem 0 2rem;">
+            <h2>ML Systems & MLOps</h2>
+            <p>Data pipelines, model development, deployment, and monitoring with best practices.</p>
+            <ul>
+                <li>Feature stores and data quality</li>
+                <li>Experiment tracking and reproducibility</li>
+                <li>Model serving, canary, A/B and evals</li>
+                <li>Monitoring, drift detection, incident response</li>
+            </ul>
+        </section>
+
+        <section class="cta" style="padding-top:0;">
+            <div class="cta-card">
+                <h2>Let’s scope your next project</h2>
+                <p>We’ll propose an approach in days, not weeks.</p>
+                <a href="./contact.html" class="btn btn-primary">Start a conversation</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="/" class="brand">
+                    <img src="./assets/img/logo.svg" alt="BoboTech logo" class="logo small">
+                    <span class="brand-name">BoboTech</span>
+                </a>
+                <p class="muted">AI and innovation partners for forward-thinking teams.</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="./services.html">Services</a>
+                <a href="./about.html">About</a>
+                <a href="./contact.html">Contact</a>
+            </nav>
+            <form id="newsletterForm" class="newsletter" novalidate>
+                <label for="newsletterEmail" class="sr-only">Email</label>
+                <input id="newsletterEmail" type="email" placeholder="Your email" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+                <p class="form-help" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+        <div class="legal container">
+            <small>© <span id="year"></span> BoboTech. All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
+
+
